@@ -1,0 +1,86 @@
+# Build results
+/[Bb]in/
+/[Oo]bj/
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Rider
+.idea/
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.assets.json
+NuGet.Config
+nuget.config
+
+# .NET Core
+project.lock.json
+artifacts/
+
+# Visual Studio 2015+
+*.Cache
+*.DotSettings
+*.UserSettings
+*.pidb
+*.svclog
+*.scc
+*.userosscache
+
+# MSBuild
+*.targets
+*.props
+
+# DotCover
+*.snap
+
+# SQL Server files
+*.mdf
+*.ldf
+
+# Backup files
+*.bak
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# Local .NET dev certificates (важно!)
+**/localhost*
+**/aspnetapp.pfx
+**/https.pfx
+
+# Логи
+*.log
+logs/
+
+# Environment
+.env
